@@ -1,0 +1,306 @@
+:root {
+    --cor-primary: #ffd700;
+    --cor-secondary: #ff6b35;
+    --cor-accent: #dc143c;
+    --cor-dark: #8b0000;
+    --cor-white: #ffffff;
+    --cor-error: #ff4444;
+    --cor-success: #d4edda;
+    --text-shadow-light: 1px 1px 2px rgba(0,0,0,0.7);
+    --text-shadow-medium: 1px 1px 3px rgba(0,0,0,0.8);
+    --text-shadow-heavy: 2px 2px 4px rgba(0,0,0,0.5);
+    --font-serif: Georgia, 'Times New Roman', Times, serif;
+    --font-sans: 'Noto Sans JP', Arial, sans-serif;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(../imagem/restaurante-coreano.webp);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: var(--font-serif);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: var(--cor-white);
+    margin: 0;
+    text-shadow: 
+        2px 2px 4px rgba(220, 20, 60, 0.8),
+        0 0 20px rgba(255, 215, 0, 0.5),
+        3px 3px 6px rgba(0,0,0,0.7);
+    letter-spacing: 0.1em;
+    font-family: var(--font-serif);
+}
+
+h1::first-letter {
+    color: var(--cor-primary);
+}
+
+header p {
+    font-size: 1.5rem;
+    color: var(--cor-white);
+    margin: 10px 0;
+    max-width: 800px;
+    text-shadow: var(--text-shadow-medium);
+    line-height: 1.6;
+    font-weight: bold;
+}
+
+p {
+    font-family: var(--font-serif);
+    color: var(--cor-white);
+    font-weight: bold;
+}
+
+/* NAVEGAÇÃO */
+nav {
+    margin-top: 20px;
+}
+
+a {
+    font-family: var(--font-serif);
+}
+
+.link-cardapio {
+    display: inline-block;
+    background: var(--cor-primary);
+    color: var(--cor-accent);
+    padding: 15px 40px;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: var(--transition);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    will-change: transform, background-color;
+}
+
+.link-cardapio:hover {
+    transform: translateY(-3px);
+    background: var(--cor-white);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+/* RELÓGIO */
+.relogio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--cor-primary), var(--cor-secondary));
+    border: 3px solid var(--cor-dark);
+    border-radius: 20px;
+    padding: 15px 25px;
+    font-family: var(--font-sans);
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--cor-white);
+    text-shadow: var(--text-shadow-heavy);
+    box-shadow: 0 8px 16px rgba(139,0,0,0.3);
+    margin: 20px auto;
+    width: fit-content;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.relogio > div {
+    background: rgba(0,0,0,0.3);
+    padding: 10px 15px;
+    margin: 0 2px;
+    border-radius: 8px;
+    min-width: 1.2em;
+    text-align: center;
+}
+
+.texto-promo {
+    color: var(--cor-white);
+    font-weight: bold;
+    text-shadow: var(--text-shadow-light);
+}
+
+/* ALERTA */
+.alerta {
+    display: none;
+    background: var(--cor-error);
+    color: var(--cor-white);
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: 2px solid #cc0000;
+    animation: piscar 1s infinite;
+    will-change: opacity;
+}
+
+@keyframes piscar {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0.7; }
+}
+
+/* FORMULÁRIO */
+.form-promo {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    z-index: var(--z-form);
+    position: relative;
+}
+
+.titulo-formulario {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: var(--cor-white);
+    margin-bottom: 25px;
+    text-shadow: 
+        2px 2px 4px rgba(220, 20, 60, 0.6),
+        0 0 15px rgba(255, 215, 0, 0.4);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+#email {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    font-family: Arial, sans-serif;
+}
+
+#email:focus {
+    outline: none;
+    border-color: var(--cor-secondary);
+}
+
+#email.erro {
+    border-color: var(--cor-error);
+    background-color: #ffe6e6;
+}
+
+.checkbox-group {
+    text-align: left;
+}
+
+.checkbox-group label {
+    color: var(--cor-white);
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-shadow: var(--text-shadow-light);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.checkbox-group label:hover {
+    color: var(--cor-primary);
+}
+
+#termos {
+    accent-color: var(--cor-primary);
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.btn-enviar {
+    background: linear-gradient(135deg, var(--cor-secondary), var(--cor-primary));
+    color: var(--cor-white);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+    width: 100%;
+    will-change: transform;
+}
+
+.btn-enviar:hover {
+    transform: translateY(-2px);
+}
+
+.sucesso {
+    background: var(--cor-success);
+    color: #155724;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.erro-email, .erro-termos {
+    color: var(--cor-error);
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+    color: var(--cor-white);
+    margin-top: 50px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 1024px) {
+    h1 { font-size: 3.2rem; }
+    header p { font-size: 1.3rem; }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2.8rem; }
+    header p { font-size: 1.2rem; }
+    header { padding: 60px 15px; }
+    .relogio { font-size: 1.2em; }
+    .form-promo { max-width: 90%; }
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 2rem; }
+    header p { font-size: 1rem; }
+    header { padding: 40px 10px; min-height: 50vh; }
+    .relogio { font-size: 1em; padding: 10px 15px; }
+    .link-cardapio { font-size: 1rem; padding: 12px 30px; }
+}
+
+/* Acessibilidade - Respeitar preferências de movimento */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Restaurante especializado em culinária coreana. Confira nosso cardápio e aproveite nossas promoções!">
+    <meta name="author" content="Tech4me">
+    <title>Restaurante Coreano</title>
+    <link rel="stylesheet" type="text/css" href="../css/index.css">
+</head>
+<body>
+    <header>
+        <h1>Restaurante Coreano</h1>
+        <p>Restaurante de culinária típica da Coreia do Sul, especializado no famoso churrasco coreano!</p>
+        <p>Confira nosso cardápio e aprecie nossa cozinha!</p>
+        <nav>
+            <a href="cardapio.html" class="link-cardapio">Cardápio</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- RELÓGIO -->
+        <div class="relogio">
+            <div class="texto-promo">Promoção se encerra em:</div>
+            <div class="tempo">
+                <div class="unidade">
+                    <div id="hora"></div>
+                    <span>horas</span>
+                </div>
+                <div class="unidade">
+                    <div id="minuto"></div>
+                    <span>minutos</span>
+                </div>
+                <div class="unidade">
+                    <div id="segundo"></div>
+                    <span>segundos</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="alerta" style="display: none;">⚠️ ATENÇÃO: Promoções do dia expiraram! Volte amanhã para novas ofertas no churrasco coreano! 🍖</div>
+
+        <!-- FORMULÁRIO -->
+        <div class="form-promo">
+            <h2 class="titulo-formulario">Cadastro para promoções</h2>
+            <form id="form-promo">
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                    <span class="erro-email" style="display: none;"></span>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="termos" name="termos" value="aceito" required>
+                        Concordo em receber promoções
+                    </label>
+                    <span class="erro-termos" style="display: none;">Você deve concordar com os termos!</span>
+                </div>
+                <button type="submit" class="btn-enviar">Enviar</button>
+            </form>
+            <div id="sucesso" class="sucesso" style="display: none;">✅ E-mail cadastrado com sucesso! Você receberá nossas promoções.</div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Restaurante Coreano. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="../js/index.js"></script>
+</body>
+</html>

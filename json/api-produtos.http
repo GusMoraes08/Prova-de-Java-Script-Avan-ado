@@ -1,0 +1,113 @@
+### CADASTRAR PRODUTO 1 - Bulgogi
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Buldogi",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/buldogi.jpg",
+  "produto": "Prato mais tradicional coreana.",
+  "descricao": "Fatias finas de carne (geralmente bovina) marinadas e grelhadas em churrasqueira ou chapa de ferro"
+}
+
+###
+
+### CADASTRAR PRODUTO 2 - Bibimbap
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Bibimbap",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/bibimbap.jpg",
+  "produto": "Arroz misto coreano",
+  "descricao": " Consiste basicamente em arroz branco, vegetais e carne misturados e preparados em tigela de pedra vulcânica"
+}
+
+###
+
+### CADASTRAR PRODUTO 3 - Kimchi
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Kimchi",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/kimchi.jpg",
+  "produto": "Repolho fermentado",
+  "descricao": "Feito com vegetais fermentados (principalmente acelga ou rabanete) temperados com uma mistura de pimentas (gochugaru), alho, gengibre, cebolinha, e um toque de molho de peixe (jeotgal) ou pasta de camarão, para depois fermentar e desenvolver seu sabor característico picante e umami."
+}
+
+###
+
+### CADASTRAR PRODUTO 4 - Bingsu
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Bingsu",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/bingsu.jpg",
+  "produto": "Sobremesa mais tradicional coreana.",
+  "descricao": "Gelo raspado à base de leite, coberto com uma variedade de ingredientes doces como feijão vermelho doce (pat), leite condensado, frutas, xaropes e até sorvete, em versões mais modernas."
+}
+
+### CADASTRAR PRODUTO 5 - Bungeoppang
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Bungeoppang",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/bungeoppang.webp",
+  "produto": "Peixe de massa recheado",
+  "descricao": "Em formato de peixe, que consiste numa massa de panqueca dourada e crocante recheada, tradicionalmente, com pasta de feijão vermelho doce, mas também com recheios como chocolate, creme ou queijo."
+}
+
+### CADASTRAR PRODUTO 6 - Hotteok
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Hotteok",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/hotteok.webp",
+  "produto": "Doce tradicional coreano",
+  "descricao": "Doce tradicional coreano feito com massa de pão doce recheada com mel, açúcar e especiarias."
+}
+
+### CADASTRAR PRODUTO 7 - Japachae
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Japachae",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/japachae.png",
+  "produto": "Macarrão de batata doce",
+  "descricao": "Prato feito com macarrão de batata-doce (dangmyeon) salteado com uma variedade de legumes, carne (geralmente bovina) e temperos como molho de soja, óleo de gergelim e alho."
+}
+
+### CADASTRAR PRODUTO 8 - Pajeon
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Pajeon",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/pajeon.jpg",
+  "produto": "Panqueca de vegetais e carne",
+  "descricao": "Panqueca frita feita com uma mistura de vegetais e carne, servida com molho de soja."
+}
+
+### CADASTRAR PRODUTO 9 - Kimchi Jjigae
+POST https://tech4japa.fly.dev/produtos
+Content-Type: application/json
+
+{
+  "nome": "Kimchi Jjigae",
+  "restaurante": "Restaurante Coreano",
+  "imagem": "../imagem/kimchi_jjigae.jpg",
+  "produto": "Sopa de kimchi",
+  "descricao": "Sopa feita com kimchi fermentado, carne (geralmente porco) e outros ingredientes como tofu, cebolinha e alho."
+}
